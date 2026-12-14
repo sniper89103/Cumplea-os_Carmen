@@ -146,7 +146,6 @@ h1 {
 .deseo p { line-height: 1.55; }
 
 .final { text-align: center; margin-top: 56px; }
-#firma { font-family: 'Pacifico', cursive; font-size: 1.5rem; margin-bottom: 22px; }
 
 @media (prefers-reduced-motion: reduce) {
   .anillo, .foto, .gift, .petalo { animation: none; }

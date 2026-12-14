@@ -1,6 +1,5 @@
 /* ============ PERSONALIZA AQUÍ ============ */
 const CONFIG = {
-  tuNombre: "TU NOMBRE",   // <- cambia esto por tu nombre
   mensaje:
     "Sé que llegué tarde, pero no quise dejar pasar tu día sin decirte que eres una persona especial. " +
     "Gracias por ser tan linda amiga. ¡Que la pases hermoso, Ramna!"
@@ -104,7 +103,6 @@ $("abrir").addEventListener("click", () => {
   crearPetalos();
   setTimeout(() => lanzarConfeti(220), 500);
   setTimeout(() => escribir(CONFIG.mensaje, $("escribiendo")), 1200);
-  $("firma").textContent = "Con cariño, " + CONFIG.tuNombre + " 💛";
 });
 
 /* ---------- Botones ---------- */

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Para Ramna 🎂</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Pantalla de entrada (necesaria para que el navegador permita la música) -->
+  <div id="intro">
+    <div class="intro-box">
+      <div class="gift">🎁</div>
+      <h2>Tengo una sorpresa para ti, Ramna</h2>
+      <button id="abrir">Abrir sorpresa</button>
+    </div>
+  </div>
+
+  <canvas id="confetti"></canvas>
+  <div id="petalos" aria-hidden="true"></div>
+
+  <button id="musica-btn" aria-label="Silenciar o activar música" hidden>🔊</button>
+
+  <main id="contenido" class="oculto">
+
+    <section class="hero">
+      <p class="atrasado">¡Un poquito tarde, pero con todo el cariño!</p>
+      <h1>Feliz cumpleaños</h1>
+
+      <div class="foto-wrap">
+        <div class="anillo"></div>
+        <div class="foto">
+          <img id="foto" src="foto.jpg" alt="Carmen, Ramna" onerror="this.parentElement.classList.add('sin-foto')">
+          <span class="emoji-foto">🎂</span>
+        </div>
+      </div>
+
+      <h2 class="nombre">Carmen <small>“Ramna”</small></h2>
+      <p id="escribiendo" class="mensaje-tipeado"></p>
+    </section>
+
+    <section class="deseos">
+      <article class="deseo"><span>🌼</span><p>Que este nuevo año te llene de alegría y de gente que sí se acuerda de ti.</p></article>
+      <article class="deseo"><span>✨</span><p>Que todos tus sueños se vayan cumpliendo, uno por uno.</p></article>
+      <article class="deseo"><span>🎶</span><p>Que nunca falten risas, música y días bonitos en Tupiza.</p></article>
+    </section>
+
+    <section class="final">
+      <p id="firma"></p>
+      <button id="otra">Lanzar confeti 🎉</button>
+    </section>
+
+  </main>
+
+  <audio id="audio" src="musica.mp3" loop preload="auto"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
